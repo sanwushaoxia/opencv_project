@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output/
+assets/*.png
+assets/*.jpg
+assets/*.mp4
+.idea/
+.vscode/
+*.egg-info/
+.DS_Store
